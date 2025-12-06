@@ -1024,6 +1024,13 @@
     githubId = 120214979;
     name = "aktaboot";
   };
+  al3x = {
+    email = "a@l3x.in";
+    github = "shaftoe";
+    githubId = 281389;
+    name = "Alexander Fortin";
+    keys = [ { fingerprint = "048B 087A CCA3 65E5 77EF  0BC2 975E 8D37 C533 45A7"; } ];
+  };
   al3xtjames = {
     email = "nix@alextjam.es";
     github = "al3xtjames";
